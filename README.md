@@ -11,6 +11,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-3.2%20Ultra-yellow?style=flat-square)](https://github.com/juraijmughal378-png/recon-toolkit)
 [![Stars](https://img.shields.io/github/stars/juraijmughal378-png/recon-toolkit?style=flat-square&color=gold)](https://github.com/juraijmughal378-png/recon-toolkit/stargazers)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779229.svg)](https://doi.org/10.5281/zenodo.24779229)
 
 </div>
 
