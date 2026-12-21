@@ -1,135 +1,64 @@
-# 🛡 Recon Toolkit Pro v3.2 Ultra
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=RECON%20TOOLKIT&fontSize=36&fontColor=00ff9d&animation=fadeIn&fontAlignY=38&desc=OSINT%20and%20Reconnaissance%20Toolkit&descAlignY=58&descColor=ffffff" alt="RECON TOOLKIT"></p>
 
-<div align="center">
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00FF9D&center=true&vCenter=true&width=640&lines=Learn.+Build.+Prove+it.;Findings+need+evidence+and+a+fix.;The+scanner+proposes.+The+evidence+disposes." alt="Typing SVG"></p>
 
-![Recon Toolkit Pro](screenshots/menu.png)
+```mermaid
+flowchart LR
+  A["🎯 Target"] --> B["🛡️ Work"] --> C["📊 Evidence"] --> D["📄 Report + fix"]
+```
 
-**Advanced OSINT & Attack Surface Intelligence Platform**
+| 🏷️ | 🏷️ |
+|---|---|
+| <img alt="Docs" src="https://img.shields.io/badge/Docs-3776AB?style=for-the-badge&logoColor=white"> | <a href="https://github.com/juraijmughal378-png/recon-toolkit/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/juraijmughal378-png/recon-toolkit?style=for-the-badge&color=yellow&logo=github&logoColor=black"></a> |
+| <img alt="Authorised only" src="https://img.shields.io/badge/Authorised%20targets-ONLY-critical?style=for-the-badge&logo=shield&logoColor=white"> | <img alt="Status" src="https://img.shields.io/badge/Status-Documented-brightgreen?style=for-the-badge"> |
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python)](https://python.org)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Kali-red?style=flat-square&logo=linux)](https://kali.org)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-3.2%20Ultra-yellow?style=flat-square)](https://github.com/juraijmughal378-png/recon-toolkit)
-[![Stars](https://img.shields.io/github/stars/juraijmughal378-png/recon-toolkit?style=flat-square&color=gold)](https://github.com/juraijmughal378-png/recon-toolkit/stargazers)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779229.svg)](https://doi.org/10.5281/zenodo.24779229)
+<p align="center"><a href="https://github.com/juraijmughal378-png/recon-toolkit"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=juraijmughal378-png&repo=recon-toolkit&theme=tokyonight&hide_border=true" alt="Repo stats"></a> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"></p>
 
-</div>
+> [!IMPORTANT]
+> 🚦 **About:** Advanced OSINT & Attack Surface Intelligence Platform
 
----
+## 🤔 Why
 
-## ⚡ Overview
+Advanced OSINT & Attack Surface Intelligence Platform
 
-Recon Toolkit Pro is a fully automated **OSINT & Attack Surface Intelligence** platform built in Python. It combines 10 powerful reconnaissance modules into a single interactive terminal application with professional Rich UI, HTML/JSON/Markdown reporting, and production-grade scanning engines.
+**🐉 The scanner proposes. The evidence disposes.**
 
-> ⚠️ **For authorized security testing only. Do not use against targets you don't own or have explicit permission to test.**
+## ✨ Highlights
 
----
+| | |
+|---|---|
+| 🛡️ | **HTML — Interactive dark-theme report** |
+| 🔎 | **JSON — Machine-readable output** |
+| ⚙️ | **Markdown — Readable text report** |
+| 📊 | **GitHub: @juraijmughal378-png** |
 
-## 🔥 Modules
-
-| # | Module | Engine | Sources |
-|---|--------|--------|---------|
-| 1 | 🔍 Subdomain Enumeration | Ultra 15-source | crt.sh, HackerTarget, AlienVault, Wayback, RapidDNS, ThreatCrowd, Anubis, CommonCrawl, Zone Transfer, DNS Brute, Permutations |
-| 2 | 🔌 Port Scanner | TCP + UDP | 1000+ ports, banner grabbing, OS fingerprint, CVE hints, risk scoring |
-| 3 | 🌐 WHOIS & DNS | Multi-source | All DNS types, GeoIP, ASN, SPF/DMARC/DKIM, DNSSEC, threat intel |
-| 4 | 🔎 Google Dorking | 80+ dorks | 12 categories, Bing/DDG fallback, severity rated |
-| 5 | 🛡 WAF Detection | Behavioral | 35+ vendors, payload testing, bypass techniques |
-| 6 | 📧 Email Harvesting | 10-source | Website crawl, WHOIS, crt.sh, GitHub, PGP, pattern generation |
-| 7 | 👁 Shodan Intelligence | Full API | Exposure scoring, honeypot detection, org search, CVEs |
-| 8 | 🖥 Tech Fingerprinting | 80+ techs | CMS, frameworks, servers, CDN, security headers, favicon hash |
-| 9 | 🔒 SSL/TLS Analysis | Grade A+→F | 3-method cert, POODLE/BEAST/CRIME/SWEET32, CT logs, HSTS preload |
-| 10 | 💀 CVE Correlation | NVD API v2 | CISA KEV, CVSS v3, offline DB, exploit detection |
-
----
-
-## 🚀 Installation
+## 🚀 Quickstart
 
 ```bash
-# Clone the repository
 git clone https://github.com/juraijmughal378-png/recon-toolkit.git
-cd recon-toolkit
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run
-python3 main.py
 ```
 
----
+<details><summary>📄 Full report & links</summary>
 
-## 🎮 Usage
+- 🔗 [Repository](https://github.com/juraijmughal378-png/recon-toolkit)
 
-```bash
-python3 main.py
-```
+</details>
 
-```
-Select module:
-  1-10  →  Single module
-  88    →  Full scan (all 10 modules)
-  99    →  Custom scan (pick modules)
-  0     →  Exit
-```
+## 🧭 Guardrails
 
----
+> [!WARNING]
+> Lab / authorised targets only — written permission before testing anything you do not own.
 
-## 📁 File Structure
+- ✅ **Authorised targets only**
+- 🪪 **Honest evidence** — results labelled as observed, nothing inflated
+- 📄 **Fix included** — findings carry remediation, not just problems
 
-```
-recon-toolkit/
-├── main.py                  ← Entry point + interactive menu
-├── requirements.txt
-├── modules/
-│   ├── subdomain.py         ← 15-source subdomain enumeration
-│   ├── portscan.py          ← TCP+UDP port scanner
-│   ├── whois_info.py        ← WHOIS + DNS + GeoIP + ASN
-│   ├── dorking.py           ← Google dorking engine
-│   ├── waf_detect.py        ← WAF detection + bypass
-│   ├── email_harvest.py     ← Email harvesting
-│   ├── shodan_lookup.py     ← Shodan API integration
-│   ├── fingerprint.py       ← Technology fingerprinting
-│   ├── ssl_scan.py          ← SSL/TLS analysis
-│   └── cve_check.py         ← CVE correlation engine
-├── ui/
-│   └── rich_ui.py           ← Terminal UI
-├── reports/
-│   └── report_gen.py        ← HTML + JSON + Markdown reports
-├── wordlists/
-│   └── subdomains.txt       ← DNS brute-force wordlist
-└── screenshots/
-    └── menu.png
-```
+## 👥 Contributors
 
----
+<p align="center"><a href="https://github.com/juraijmughal378-png"><img src="https://github.com/juraijmughal378-png.png?size=80" width="70" alt="Juraij Sadaqat"></a></p>
 
-## 🔑 Optional API Keys
+<p align="center">🐉 <b><a href="https://github.com/juraijmughal378-png">Juraij Sadaqat</a></b> — author, Web Application Penetration Tester | CEH · <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/">Portfolio</a></p>
 
-```bash
-export SHODAN_API_KEY="your_key"    # shodan.io
-export NVD_API_KEY="your_key"       # nvd.nist.gov (free)
-```
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=juraijmughal378-png&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity"></p>
 
----
-
-## 📊 Reports
-
-After each scan, save reports in 3 formats:
-- **HTML** — Interactive dark-theme report
-- **JSON** — Machine-readable output
-- **Markdown** — Readable text report
-
-Reports saved to `reports/` directory.
-
----
-
-## 👤 Author
-
-**Juraij Sadaqat**
-- GitHub: [@juraijmughal378-png](https://github.com/juraijmughal378-png)
-
----
-
-<div align="center">
-<sub>For authorized security testing only — Recon Toolkit Pro v3.2 Ultra</sub>
-</div>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" alt="footer"></p>
