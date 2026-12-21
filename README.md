@@ -17,6 +17,8 @@ flowchart LR
 > [!IMPORTANT]
 > 🚦 **About:** Advanced OSINT & Attack Surface Intelligence Platform
 
+<p align="center"><img src="screenshots/menu.png" width="800" alt="Recon Toolkit terminal menu"></p>
+
 ## 🤔 Why
 
 Advanced OSINT & Attack Surface Intelligence Platform
